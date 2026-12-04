@@ -1,0 +1,28 @@
+name: Bug report
+description: Report a problem with an existing watchface.
+title: "[Watchface name]: "
+body:
+  - type: markdown
+    attributes:
+      value: Before submitting, please check if a similar issue already exists.
+  - type: input
+    id: watchface-name
+    attributes:
+      label: Watchface name
+      placeholder: e.g. Modular
+    validations:
+      required: true
+  - type: input
+    id: watch-model
+    attributes:
+      label: Watch model
+      placeholder: e.g. Amazfit Balance 2
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the issue
+      description: Describe what happened and what you expected to happen. Attach screenshots or photos if possible.
+    validations:
+      required: true
