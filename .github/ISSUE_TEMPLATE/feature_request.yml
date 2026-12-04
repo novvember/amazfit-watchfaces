@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an improvement to an existing watchface.
+title: "[Watchface name]: "
+body:
+  - type: markdown
+    attributes:
+      value: Before submitting, please check if a similar issue already exists.
+  - type: input
+    id: watchface-name
+    attributes:
+      label: Watchface name
+      placeholder: e.g. Modular
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe your suggestion
+      description: Describe what you would like to add or change. Attach images or examples if applicable.
+    validations:
+      required: true
