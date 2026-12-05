@@ -1,6 +1,8 @@
 name: Feature request
 description: Suggest an improvement to an existing watchface.
 title: "[Watchface name]: "
+type: Feature
+labels: ["status: new"]
 body:
   - type: markdown
     attributes:

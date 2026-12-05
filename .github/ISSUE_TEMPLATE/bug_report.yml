@@ -1,6 +1,8 @@
 name: Bug report
 description: Report a problem with an existing watchface.
 title: "[Watchface name]: "
+type: Bug
+labels: ["status: new"]
 body:
   - type: markdown
     attributes:
